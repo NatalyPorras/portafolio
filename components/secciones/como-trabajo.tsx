@@ -8,7 +8,11 @@ export function ComoTrabajo() {
   const t = useTranslations("ComoTrabajo");
 
   return (
-    <section id="como-trabajo" aria-labelledby="como-trabajo-titulo">
+    <section
+      id="como-trabajo"
+      aria-labelledby="como-trabajo-titulo"
+      className="border-y bg-muted/50"
+    >
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
         <EncabezadoSeccion
           id="como-trabajo-titulo"

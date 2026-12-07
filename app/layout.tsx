@@ -7,6 +7,7 @@ import { Cabecera } from "@/components/cabecera";
 import { Pie } from "@/components/pie";
 import { ProveedorTema } from "@/components/tema/proveedor-tema";
 import { perfil } from "@/data/perfil";
+import { URL_SITIO } from "@/lib/sitio";
 
 import "./globals.css";
 
@@ -24,10 +25,13 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Metadatos");
 
   return {
+    metadataBase: new URL(URL_SITIO),
     title: t("titulo"),
     description: t("descripcion"),
     authors: [{ name: perfil.nombre }],
+    alternates: { canonical: "/" },
     openGraph: {
+      url: "/",
       title: t("titulo"),
       description: t("descripcion"),
       siteName: perfil.nombre,

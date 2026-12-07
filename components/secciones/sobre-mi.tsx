@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 
 import { EncabezadoSeccion } from "@/components/encabezado-seccion";
+import { ListaTecnologias } from "@/components/proyectos/lista-tecnologias";
 import { perfil } from "@/data/perfil";
 
 const parrafos = ["quien", "gusto", "codigo"] as const;
@@ -11,11 +12,7 @@ export function SobreMi() {
   const datos = { nombre: perfil.nombre, ciudad: perfil.ciudad };
 
   return (
-    <section
-      id="sobre-mi"
-      aria-labelledby="sobre-mi-titulo"
-      className="border-y bg-muted/50"
-    >
+    <section id="sobre-mi" aria-labelledby="sobre-mi-titulo">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-[minmax(0,18rem)_1fr] lg:gap-16">
         <div className="relative mx-auto aspect-square w-full max-w-72 overflow-hidden rounded-3xl bg-primary">
           {perfil.foto ? (
@@ -46,16 +43,7 @@ export function SobreMi() {
           <h3 className="mt-8 font-sans text-sm font-semibold tracking-wide text-muted-foreground uppercase">
             {t("tecnologias")}
           </h3>
-          <ul className="mt-3 flex flex-wrap gap-2">
-            {perfil.tecnologias.map((tecnologia) => (
-              <li
-                key={tecnologia}
-                className="rounded-full border bg-background px-3.5 py-1.5 text-sm font-medium"
-              >
-                {tecnologia}
-              </li>
-            ))}
-          </ul>
+          <ListaTecnologias tecnologias={perfil.tecnologias} className="mt-3" />
         </div>
       </div>
     </section>

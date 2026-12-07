@@ -3,12 +3,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 
+import {
+  MarcoNavegador,
+  direccionVisible,
+} from "@/components/proyectos/marco-navegador";
 import { Button } from "@/components/ui/button";
 import { perfil } from "@/data/perfil";
-import celular from "@/public/proyectos/sazon-de-casa/celular-inicio.jpg";
-import escritorio from "@/public/proyectos/sazon-de-casa/escritorio.jpg";
+import { proyectos } from "@/data/projects";
 
 const puntos = ["precio", "avances", "soporte"] as const;
+
+// El primer proyecto de la lista es el que se muestra en la portada.
+const destacado = proyectos[0];
+const celular = destacado.imagenes.celular[0];
 
 export function Inicio() {
   const t = useTranslations("Inicio");
@@ -61,43 +68,34 @@ export function Inicio() {
       </div>
 
       <figure className="relative pb-8 pl-6 sm:pl-12">
-        <div className="overflow-hidden rounded-xl border bg-card shadow-2xl shadow-primary/10">
-          <div
-            aria-hidden="true"
-            className="flex items-center gap-1.5 border-b bg-muted px-3 py-2"
-          >
-            <span className="size-2.5 rounded-full bg-foreground/15" />
-            <span className="size-2.5 rounded-full bg-foreground/15" />
-            <span className="size-2.5 rounded-full bg-foreground/15" />
-            <span className="ml-2 truncate rounded-md bg-background px-2 py-0.5 text-xs text-muted-foreground">
-              sazon-de-casa-psi.vercel.app
-            </span>
-          </div>
+        <MarcoNavegador direccion={direccionVisible(destacado.demoUrl)}>
           <Image
-            src={escritorio}
-            alt={t("captura", { nombre: perfil.nombre })}
+            src={destacado.imagenes.portada.src}
+            alt={destacado.imagenes.portada.alt}
             sizes="(min-width: 1024px) 520px, (min-width: 640px) 90vw, 95vw"
             placeholder="blur"
             loading="eager"
             fetchPriority="high"
           />
-        </div>
-        <div className="absolute bottom-0 left-0 w-[26%] max-w-36 overflow-hidden rounded-[1.1rem] border-4 border-foreground bg-foreground shadow-xl">
-          <Image
-            src={celular}
-            alt={t("capturaCelular")}
-            sizes="144px"
-            placeholder="blur"
-            className="rounded-[0.8rem]"
-          />
-        </div>
+        </MarcoNavegador>
+        {celular && (
+          <div className="absolute bottom-0 left-0 w-[26%] max-w-36 overflow-hidden rounded-[1.1rem] border-4 border-foreground bg-foreground shadow-xl">
+            <Image
+              src={celular.src}
+              alt={celular.alt}
+              sizes="144px"
+              placeholder="blur"
+              className="rounded-[0.8rem]"
+            />
+          </div>
+        )}
         <figcaption className="mt-3 text-right text-sm text-muted-foreground">
           {t("etiquetaCaptura")}:{" "}
           <Link
-            href="/#proyectos"
+            href={`/proyectos/${destacado.slug}`}
             className="font-medium text-foreground underline underline-offset-4"
           >
-            Sazón de Casa
+            {destacado.titulo}
           </Link>
         </figcaption>
       </figure>

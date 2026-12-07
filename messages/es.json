@@ -38,8 +38,6 @@
       "avances": "Avances que puedes ver",
       "soporte": "Soporte después de la entrega"
     },
-    "captura": "Captura de Sazón de Casa, una web para restaurante hecha por {nombre}",
-    "capturaCelular": "La misma web vista en un celular",
     "etiquetaCaptura": "Proyecto reciente"
   },
   "Servicios": {
@@ -104,5 +102,35 @@
     },
     "tecnologias": "Tecnologías que uso",
     "foto": "Foto de {nombre}"
+  },
+  "Proyectos": {
+    "titulo": "Proyectos",
+    "bajada": "Cada proyecto resuelve un problema real de un negocio. Puedes probar la demo y revisar el código.",
+    "problema": "El problema",
+    "verCaso": "Ver el caso completo",
+    "verCasoDe": "Ver el caso completo de {titulo}",
+    "demo": "Ver demo",
+    "codigo": "Ver código",
+    "nuevaPestana": "(se abre en otra pestaña)"
+  },
+  "Caso": {
+    "volver": "Todos los proyectos",
+    "problema": "El problema",
+    "solucion": "La solución",
+    "funcionalidades": "Qué hace",
+    "resultados": "Resultados",
+    "enCelular": "Así se ve en el celular",
+    "tecnologias": "Tecnologías",
+    "llamada": "¿Necesitas algo parecido para tu negocio?",
+    "llamadaBajada": "Cuéntame qué quieres resolver y te respondo con una propuesta y un precio cerrado.",
+    "escribeme": "Escríbeme por WhatsApp",
+    "mensaje": "Hola, Nataly. Vi el proyecto {titulo} en tu página y quiero algo parecido para mi negocio.",
+    "tituloPagina": "{titulo}: {tipo}"
+  },
+  "NoEncontrada": {
+    "titulo": "Esta página no existe",
+    "texto": "Puede que el enlace esté mal escrito o que la página se haya movido.",
+    "volver": "Volver al inicio",
+    "tituloPestana": "Página no encontrada"
   }
 }
