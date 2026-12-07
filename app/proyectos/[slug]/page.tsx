@@ -17,7 +17,10 @@ export async function generateMetadata({
 }: PageProps<"/proyectos/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const proyecto = buscarProyecto(slug);
-  if (!proyecto) return {};
+  if (!proyecto) {
+    const tNoEncontrada = await getTranslations("NoEncontrada");
+    return { title: tNoEncontrada("tituloPestana") };
+  }
 
   const t = await getTranslations("Caso");
   const titulo = `${t("tituloPagina", { titulo: proyecto.titulo, tipo: proyecto.tipo })} | ${perfil.nombre}`;

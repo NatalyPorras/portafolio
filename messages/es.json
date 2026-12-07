@@ -5,7 +5,6 @@
   },
   "Navegacion": {
     "etiqueta": "Secciones",
-    "inicio": "Ir al inicio",
     "saltar": "Saltar al contenido",
     "servicios": "Servicios",
     "proyectos": "Proyectos",
@@ -177,5 +176,10 @@
       "necesito": "Necesito: {tipo}."
     },
     "mensajeInicial": "Hola, Nataly. Vi tu página y quiero conversar sobre un proyecto."
+  },
+  "Compartir": {
+    "titulo": "Desarrollo webs y sistemas a medida para negocios",
+    "detalle": "Next.js · NestJS · TypeScript",
+    "alt": "Nataly Porras, dev full stack: desarrollo webs y sistemas a medida para negocios con Next.js y NestJS"
   }
 }
