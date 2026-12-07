@@ -1,0 +1,30 @@
+{
+  "Metadatos": {
+    "titulo": "Nataly Porras | Webs y sistemas a medida con Next.js y NestJS",
+    "descripcion": "Desarrollo webs y sistemas a medida para negocios con Next.js y NestJS: páginas que venden, reservas, inventarios y pagos en línea. Desde Lima, Perú."
+  },
+  "Navegacion": {
+    "etiqueta": "Secciones",
+    "inicio": "Ir al inicio",
+    "saltar": "Saltar al contenido",
+    "servicios": "Servicios",
+    "proyectos": "Proyectos",
+    "comoTrabajo": "Cómo trabajo",
+    "sobreMi": "Sobre mí",
+    "contacto": "Contacto",
+    "hablemos": "Hablemos"
+  },
+  "Tema": {
+    "cambiar": "Cambiar entre modo claro y oscuro"
+  },
+  "Pie": {
+    "frase": "Webs y sistemas a medida para negocios. Trabajo en remoto desde {ciudad}.",
+    "secciones": "Secciones",
+    "contacto": "Contacto",
+    "whatsapp": "WhatsApp",
+    "correo": "Correo",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "hecho": "Hecha con Next.js, Tailwind y shadcn/ui."
+  }
+}

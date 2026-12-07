@@ -1,26 +1,112 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Modo oscuro por clase (.dark en <html>), lo maneja next-themes. */
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--fuente-texto);
+  --font-heading: var(--fuente-titulos);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-resalte: var(--resalte);
+  --color-resalte-foreground: var(--resalte-foreground);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Claro: papel cálido, tinta azul noche y un índigo como color de marca. */
+:root {
+  --background: oklch(0.985 0.005 85);
+  --foreground: oklch(0.22 0.035 268);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.035 268);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.035 268);
+  --primary: oklch(0.47 0.2 275);
+  --primary-foreground: oklch(0.99 0.005 275);
+  --secondary: oklch(0.94 0.025 275);
+  --secondary-foreground: oklch(0.3 0.09 275);
+  --muted: oklch(0.95 0.008 85);
+  --muted-foreground: oklch(0.46 0.025 268);
+  --accent: oklch(0.94 0.025 275);
+  --accent-foreground: oklch(0.22 0.035 268);
+  --destructive: oklch(0.55 0.22 27);
+  --border: oklch(0.9 0.012 85);
+  --input: oklch(0.86 0.015 85);
+  --ring: oklch(0.47 0.2 275);
+  --resalte: oklch(0.84 0.15 78);
+  --resalte-foreground: oklch(0.25 0.05 60);
+  --radius: 0.75rem;
+}
+
+/* Oscuro: azul noche profundo, el índigo se aclara para mantener el contraste. */
+.dark {
+  --background: oklch(0.17 0.025 270);
+  --foreground: oklch(0.96 0.006 85);
+  --card: oklch(0.21 0.03 270);
+  --card-foreground: oklch(0.96 0.006 85);
+  --popover: oklch(0.21 0.03 270);
+  --popover-foreground: oklch(0.96 0.006 85);
+  --primary: oklch(0.74 0.14 275);
+  --primary-foreground: oklch(0.17 0.04 270);
+  --secondary: oklch(0.27 0.045 272);
+  --secondary-foreground: oklch(0.9 0.04 275);
+  --muted: oklch(0.24 0.03 270);
+  --muted-foreground: oklch(0.74 0.025 270);
+  --accent: oklch(0.27 0.045 272);
+  --accent-foreground: oklch(0.96 0.006 85);
+  --destructive: oklch(0.7 0.19 22);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: oklch(0.74 0.14 275);
+  --resalte: oklch(0.84 0.15 78);
+  --resalte-foreground: oklch(0.25 0.05 60);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth font-sans;
+    /* La cabecera fija no tapa el título al saltar a una sección. */
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-heading text-balance;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
