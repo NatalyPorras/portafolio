@@ -26,5 +26,83 @@
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "hecho": "Hecha con Next.js, Tailwind y shadcn/ui."
+  },
+  "Inicio": {
+    "saludo": "Hola, soy {nombre} · {rol} en {ciudad}",
+    "titulo": "Desarrollo webs y sistemas <resalte>a medida</resalte> para negocios con Next.js y NestJS",
+    "bajada": "Páginas que te traen clientes y sistemas que ordenan tu negocio: reservas, inventarios y pagos en línea. Tú me cuentas el problema; yo lo convierto en una herramienta que funciona.",
+    "verProyectos": "Ver proyectos",
+    "hablemos": "Hablemos",
+    "puntos": {
+      "precio": "Propuesta con precio cerrado",
+      "avances": "Avances que puedes ver",
+      "soporte": "Soporte después de la entrega"
+    },
+    "captura": "Captura de Sazón de Casa, una web para restaurante hecha por {nombre}",
+    "capturaCelular": "La misma web vista en un celular",
+    "etiquetaCaptura": "Proyecto reciente"
+  },
+  "Servicios": {
+    "titulo": "Qué puedo hacer por tu negocio",
+    "bajada": "Tres formas de trabajar juntos, según en qué punto estés.",
+    "webs": {
+      "titulo": "Webs para negocios",
+      "descripcion": "Páginas rápidas que muestran lo que ofreces y llevan a tus clientes a WhatsApp o a un formulario.",
+      "puntos": [
+        "Webs de una página y landing pages",
+        "Carta, catálogo o lista de servicios",
+        "Listas para el celular y para Google"
+      ]
+    },
+    "sistemas": {
+      "titulo": "Sistemas a medida",
+      "descripcion": "Herramientas hechas para cómo trabaja tu negocio, para dejar atrás el Excel y los mensajes sueltos.",
+      "puntos": [
+        "Reservas y agendas",
+        "Inventarios y ventas",
+        "Pagos en línea y paneles de administración"
+      ]
+    },
+    "mantenimiento": {
+      "titulo": "Mantenimiento y mejoras",
+      "descripcion": "Le doy una mano a la web o al sistema que ya tienes para que siga funcionando y crezca contigo.",
+      "puntos": [
+        "Corrección de errores",
+        "Nuevas funciones",
+        "Más velocidad y mejor SEO"
+      ]
+    }
+  },
+  "ComoTrabajo": {
+    "titulo": "Cómo trabajo",
+    "bajada": "Un proceso simple para que sepas siempre qué pasa con tu proyecto.",
+    "pasos": {
+      "conversacion": {
+        "titulo": "Conversación",
+        "descripcion": "Me cuentas tu negocio y qué necesitas resolver, por llamada o por WhatsApp."
+      },
+      "propuesta": {
+        "titulo": "Propuesta con precio cerrado",
+        "descripcion": "Te envío qué incluye, cuánto cuesta y cuándo lo entrego. Sin sorpresas a mitad de camino."
+      },
+      "desarrollo": {
+        "titulo": "Desarrollo con avances",
+        "descripcion": "Ves el avance en una versión de prueba y me das tu opinión mientras lo construyo."
+      },
+      "entrega": {
+        "titulo": "Entrega y soporte",
+        "descripcion": "Publico el proyecto, te enseño a usarlo y sigo disponible para ajustes después de la entrega."
+      }
+    }
+  },
+  "SobreMi": {
+    "titulo": "Sobre mí",
+    "parrafos": {
+      "quien": "Soy {nombre}, dev full stack en {ciudad}. Trabajo con React, Next.js, NestJS y TypeScript, del diseño de la pantalla hasta la base de datos.",
+      "gusto": "Me gusta construir herramientas que le ahorran tiempo a los negocios pequeños: menos hojas de cálculo y mensajes sueltos, más orden y más ventas.",
+      "codigo": "Escribo código claro y documentado, para que tu proyecto lo pueda mantener cualquier dev, no solo yo."
+    },
+    "tecnologias": "Tecnologías que uso",
+    "foto": "Foto de {nombre}"
   }
 }

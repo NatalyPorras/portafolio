@@ -15,4 +15,16 @@ export const perfil = {
   linkedin: "",
   /** MARCADOR: ruta de tu foto dentro de public/, por ejemplo "/foto.jpg". */
   foto: "",
+  tecnologias: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "NestJS",
+    "PostgreSQL",
+    "Prisma",
+    "Git y GitHub",
+    "Vercel",
+  ],
 } as const;
