@@ -14,9 +14,14 @@ import { enlaceWhatsApp } from "@/lib/whatsapp";
 export function Pie() {
   const t = useTranslations("Pie");
   const tNav = useTranslations("Navegacion");
+  const tContacto = useTranslations("Contacto");
 
   const contactos = [
-    { href: enlaceWhatsApp(), nombre: t("whatsapp"), Icono: IconoWhatsApp },
+    {
+      href: enlaceWhatsApp(tContacto("mensajeInicial")),
+      nombre: t("whatsapp"),
+      Icono: IconoWhatsApp,
+    },
     { href: `mailto:${perfil.correo}`, nombre: t("correo"), Icono: MailIcon },
     { href: perfil.github, nombre: t("github"), Icono: IconoGitHub },
     { href: perfil.linkedin, nombre: t("linkedin"), Icono: IconoLinkedIn },

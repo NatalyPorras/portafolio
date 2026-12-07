@@ -132,5 +132,50 @@
     "texto": "Puede que el enlace esté mal escrito o que la página se haya movido.",
     "volver": "Volver al inicio",
     "tituloPestana": "Página no encontrada"
+  },
+  "Contacto": {
+    "titulo": "Hablemos de tu proyecto",
+    "bajada": "Cuéntame qué necesitas y te respondo con preguntas o con una propuesta. Sin compromiso.",
+    "whatsapp": "Escríbeme por WhatsApp",
+    "correo": "Correo",
+    "redes": "También estoy en",
+    "nuevaPestana": "(se abre en otra pestaña)",
+    "formulario": {
+      "titulo": "O cuéntame aquí",
+      "ayuda": "Al enviar se abre WhatsApp con tu mensaje listo; solo tienes que mandarlo.",
+      "etiqueta": "Enviar un mensaje por WhatsApp",
+      "nombre": "Tu nombre",
+      "negocio": "Tu negocio",
+      "opcional": "(opcional)",
+      "tipo": "Qué necesitas",
+      "tipoElige": "Elige una opción",
+      "tipos": {
+        "web": "Una web para mi negocio",
+        "sistema": "Un sistema a medida",
+        "mantenimiento": "Mantenimiento o mejoras",
+        "otro": "Otra cosa"
+      },
+      "mensaje": "Cuéntame un poco más",
+      "mensajeAyuda": "Qué quieres lograr, para cuándo lo necesitas o una web que te guste como ejemplo.",
+      "enviar": "Enviar por WhatsApp",
+      "faltaPaso": "Falta un paso:",
+      "envialo": "envía el mensaje en WhatsApp para que me llegue.",
+      "noSeAbrio": "¿No se abrió?",
+      "abrirAqui": "Ábrelo aquí"
+    },
+    "errores": {
+      "nombreCorto": "Escribe tu nombre.",
+      "nombreLargo": "Usa 80 caracteres o menos.",
+      "negocioLargo": "Usa 80 caracteres o menos.",
+      "tipoVacio": "Elige qué necesitas.",
+      "mensajeCorto": "Cuéntame un poco más: mínimo 10 caracteres.",
+      "mensajeLargo": "Usa 1000 caracteres o menos."
+    },
+    "mensajeWhatsApp": {
+      "saludo": "Hola, Nataly. Soy {nombre}.",
+      "saludoNegocio": "Hola, Nataly. Soy {nombre}, de {negocio}.",
+      "necesito": "Necesito: {tipo}."
+    },
+    "mensajeInicial": "Hola, Nataly. Vi tu página y quiero conversar sobre un proyecto."
   }
 }

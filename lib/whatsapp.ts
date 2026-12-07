@@ -1,9 +1,7 @@
-import { perfil } from "@/data/perfil";
-
-export const MENSAJE_INICIAL =
-  "Hola, Nataly. Vi tu página y quiero conversar sobre un proyecto.";
+// Ruta relativa para que las pruebas con node --test la encuentren.
+import { perfil } from "../data/perfil.ts";
 
 /** Enlace que abre WhatsApp con el mensaje ya escrito. */
-export function enlaceWhatsApp(mensaje: string = MENSAJE_INICIAL) {
+export function enlaceWhatsApp(mensaje: string) {
   return `https://wa.me/${perfil.whatsapp}?text=${encodeURIComponent(mensaje)}`;
 }

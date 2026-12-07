@@ -1,10 +1,10 @@
 import { ComoTrabajo } from "@/components/secciones/como-trabajo";
+import { Contacto } from "@/components/secciones/contacto";
 import { Inicio } from "@/components/secciones/inicio";
 import { Proyectos } from "@/components/secciones/proyectos";
 import { Servicios } from "@/components/secciones/servicios";
 import { SobreMi } from "@/components/secciones/sobre-mi";
 
-// Contacto llega en la parte 4.
 export default function PaginaInicio() {
   return (
     <main>
@@ -13,6 +13,7 @@ export default function PaginaInicio() {
       <Proyectos />
       <ComoTrabajo />
       <SobreMi />
+      <Contacto />
     </main>
   );
 }
