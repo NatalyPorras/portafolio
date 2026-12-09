@@ -2,7 +2,7 @@
 
 Mi página personal como dev full stack: qué hago, los proyectos que he construido, cómo trabajo y una forma directa de escribirme por WhatsApp.
 
-**Demo en vivo:** próximamente
+**Demo en vivo:** [nataly-porras.vercel.app](https://nataly-porras.vercel.app)
 
 ![Inicio en escritorio, con el titular y una vista de Sazón de Casa en computadora y celular](docs/capturas/escritorio.jpg)
 
