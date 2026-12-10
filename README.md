@@ -4,7 +4,7 @@ Mi página personal como dev full stack: qué hago, los proyectos que he constru
 
 **Demo en vivo:** [nataly-porras.vercel.app](https://nataly-porras.vercel.app)
 
-![Inicio en escritorio, con el titular y una vista de Sazón de Casa en computadora y celular](docs/capturas/escritorio.jpg)
+![Inicio en escritorio, con el titular y una vista de Barbería Filo en computadora y celular](docs/capturas/escritorio.jpg)
 
 ![Inicio, proyectos y contacto en celular](docs/capturas/celular.jpg)
 

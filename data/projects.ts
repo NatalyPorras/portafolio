@@ -1,5 +1,9 @@
 import type { StaticImageData } from "next/image";
 
+import barberiaAgenda from "@/public/proyectos/barberia-filo/celular-agenda.jpg";
+import barberiaInicio from "@/public/proyectos/barberia-filo/celular-inicio.jpg";
+import barberiaReserva from "@/public/proyectos/barberia-filo/celular-reserva.jpg";
+import barberiaEscritorio from "@/public/proyectos/barberia-filo/escritorio.jpg";
 import sazonCarta from "@/public/proyectos/sazon-de-casa/celular-carta.jpg";
 import sazonInicio from "@/public/proyectos/sazon-de-casa/celular-inicio.jpg";
 import sazonReservas from "@/public/proyectos/sazon-de-casa/celular-reservas.jpg";
@@ -39,6 +43,69 @@ export type Proyecto = {
  * public/proyectos/<slug>/. La tarjeta y su página se crean solas.
  */
 export const proyectos: Proyecto[] = [
+  {
+    slug: "barberia-filo",
+    titulo: "Barbería Filo",
+    tipo: "Sistema de reservas a medida",
+    resumen:
+      "Sistema de citas para una barbería: el cliente reserva desde el celular en menos de un minuto y el negocio maneja agenda, equipo y servicios desde un panel.",
+    problema:
+      "Muchas barberías reciben las citas por WhatsApp y las anotan en un cuaderno. El barbero responde entre corte y corte, el cliente espera sin saber qué horas quedan libres y, cuando dos personas piden la misma hora, alguien se queda sin turno.",
+    solucion:
+      "Una web donde el cliente elige servicio, barbero y una hora que de verdad está libre, sin crear cuenta, y un panel donde el negocio ve la agenda del día y de la semana, organiza al equipo y sabe cuánto va a facturar. El backend calcula la disponibilidad y garantiza que dos reservas nunca choquen.",
+    funcionalidades: [
+      "Reserva en cuatro pasos desde el celular, sin crear cuenta",
+      "Solo se ofrecen horarios libres: cruza horario de atención, días libres, citas y duración del servicio",
+      "Dos reservas no pueden tomar la misma hora, ni aunque lleguen al mismo tiempo",
+      "Correo de confirmación con enlace para cancelar y botón para agregar al calendario",
+      "Agenda del día y de la semana por barbero: crear, mover, cancelar y marcar «atendida» o «no vino»",
+      "Gestión de servicios, equipo, horarios por tramos y días libres",
+      "Resumen con citas de hoy, ingreso estimado de la semana y servicio más pedido",
+      "Roles: administración ve todo y cada barbero solo su agenda",
+    ],
+    resultados: [
+      { valor: "1", etiqueta: "reserva entra de 8 a la vez" },
+      { valor: "72", etiqueta: "tests automáticos" },
+      { valor: "14", etiqueta: "días de horarios a la vista" },
+    ],
+    notaResultados:
+      "La prueba de choques lanza 8 reservas al mismo tiempo contra la API publicada: entra una y las otras 7 se rechazan. Los tests cubren la disponibilidad, la hora de Lima y la API contra una base de datos real.",
+    tecnologias: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "Vitest",
+      "Docker",
+    ],
+    imagenes: {
+      portada: {
+        src: barberiaEscritorio,
+        alt: "Portada de Barbería Filo en escritorio, con el botón para reservar cita",
+      },
+      celular: [
+        {
+          src: barberiaInicio,
+          alt: "Portada en celular con los botones para reservar y ver servicios",
+        },
+        {
+          src: barberiaReserva,
+          alt: "Paso de elegir día y hora en celular, con solo los horarios libres del barbero",
+        },
+        {
+          src: barberiaAgenda,
+          alt: "Agenda del panel en celular con las citas del día de cada barbero",
+        },
+      ],
+    },
+    demoUrl: "https://barberia-filo-lima.vercel.app",
+    repoUrl: "https://github.com/NatalyPorras/barberia-reservas",
+    aviso:
+      "Proyecto de demostración: la barbería, su equipo y sus clientes son inventados. Para ver el panel, entra con admin@barberiafilo.pe y la contraseña filo-demo-2026.",
+  },
   {
     slug: "sazon-de-casa",
     titulo: "Sazón de Casa",
