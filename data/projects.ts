@@ -4,6 +4,7 @@ import barberiaAgenda from "@/public/proyectos/barberia-filo/celular-agenda.jpg"
 import barberiaInicio from "@/public/proyectos/barberia-filo/celular-inicio.jpg";
 import barberiaReserva from "@/public/proyectos/barberia-filo/celular-reserva.jpg";
 import barberiaEscritorio from "@/public/proyectos/barberia-filo/escritorio.jpg";
+import barberiaVideoPortada from "@/public/proyectos/barberia-filo/video-portada.jpg";
 import sazonCarta from "@/public/proyectos/sazon-de-casa/celular-carta.jpg";
 import sazonInicio from "@/public/proyectos/sazon-de-casa/celular-inicio.jpg";
 import sazonReservas from "@/public/proyectos/sazon-de-casa/celular-reservas.jpg";
@@ -36,6 +37,13 @@ export type Proyecto = {
   repoUrl: string;
   /** Aviso cuando el negocio es inventado. */
   aviso?: string;
+  /** Video corto del proyecto funcionando (MP4 en public/, sin sonido). */
+  video?: {
+    src: string;
+    portada: StaticImageData;
+    /** Qué se ve en el video: también sirve a quien no puede verlo. */
+    descripcion: string;
+  };
 };
 
 /**
@@ -105,6 +113,12 @@ export const proyectos: Proyecto[] = [
     repoUrl: "https://github.com/NatalyPorras/barberia-reservas",
     aviso:
       "Proyecto de demostración: la barbería, su equipo y sus clientes son inventados. Para ver el panel, entra con admin@barberiafilo.pe y la contraseña filo-demo-2026.",
+    video: {
+      src: "/proyectos/barberia-filo/demo.mp4",
+      portada: barberiaVideoPortada,
+      descripcion:
+        "50 segundos grabados en la demo publicada, sin sonido: una reserva desde el celular en 12 segundos, el correo de confirmación, dos personas pidiendo la misma hora a la vez (entra una sola) y el panel con el resumen y la agenda del día.",
+    },
   },
   {
     slug: "sazon-de-casa",

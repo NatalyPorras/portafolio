@@ -144,6 +144,36 @@ export async function CasoProyecto({
           </div>
         </div>
 
+        {proyecto.video && (
+          <section
+            aria-labelledby="caso-video"
+            className="mx-auto max-w-6xl px-5 pb-16 sm:px-8 sm:pb-20"
+          >
+            <h2 id="caso-video" className="text-2xl font-bold sm:text-3xl">
+              {t("video")}
+            </h2>
+            <p
+              id="caso-video-descripcion"
+              className="mt-3 max-w-[65ch] text-pretty text-muted-foreground"
+            >
+              {proyecto.video.descripcion}
+            </p>
+            {/* preload="none": el video solo se descarga si alguien le da play. */}
+            <video
+              controls
+              playsInline
+              preload="none"
+              poster={proyecto.video.portada.src}
+              width={proyecto.video.portada.width}
+              height={proyecto.video.portada.height}
+              aria-describedby="caso-video-descripcion"
+              className="mt-6 h-auto w-full rounded-xl border bg-foreground shadow-lg"
+            >
+              <source src={proyecto.video.src} type="video/mp4" />
+            </video>
+          </section>
+        )}
+
         {celular.length > 0 && (
           <section
             aria-labelledby="caso-celular"
