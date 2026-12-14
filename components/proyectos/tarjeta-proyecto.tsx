@@ -26,7 +26,7 @@ export function TarjetaProyecto({ proyecto, ancha = false }: Props) {
     <article
       aria-labelledby={`proyecto-${proyecto.slug}`}
       className={cn(
-        "grid gap-6 rounded-2xl border bg-card p-5 shadow-sm sm:p-7",
+        "grid content-start gap-6 rounded-2xl border bg-card p-5 shadow-sm sm:p-7",
         ancha && "lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-10",
       )}
     >

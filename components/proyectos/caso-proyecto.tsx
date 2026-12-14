@@ -111,9 +111,9 @@ export async function CasoProyecto({
                   {proyecto.resultados.map(({ valor, etiqueta }) => (
                     <div
                       key={etiqueta}
-                      className="flex flex-col-reverse rounded-xl border bg-card p-4"
+                      className="flex flex-col-reverse justify-end rounded-xl border bg-card p-3 sm:p-4"
                     >
-                      <dt className="mt-1 text-sm text-muted-foreground">
+                      <dt className="mt-1 text-xs wrap-break-word hyphens-auto text-muted-foreground sm:text-sm">
                         {etiqueta}
                       </dt>
                       <dd className="font-heading text-4xl font-bold text-primary">

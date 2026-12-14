@@ -5,6 +5,10 @@ import barberiaInicio from "@/public/proyectos/barberia-filo/celular-inicio.jpg"
 import barberiaReserva from "@/public/proyectos/barberia-filo/celular-reserva.jpg";
 import barberiaEscritorio from "@/public/proyectos/barberia-filo/escritorio.jpg";
 import barberiaVideoPortada from "@/public/proyectos/barberia-filo/video-portada.jpg";
+import cafeInicio from "@/public/proyectos/cafe-altura/celular-inicio.jpg";
+import cafePanel from "@/public/proyectos/cafe-altura/celular-panel.jpg";
+import cafeProducto from "@/public/proyectos/cafe-altura/celular-producto.jpg";
+import cafeEscritorio from "@/public/proyectos/cafe-altura/escritorio.jpg";
 import sazonCarta from "@/public/proyectos/sazon-de-casa/celular-carta.jpg";
 import sazonInicio from "@/public/proyectos/sazon-de-casa/celular-inicio.jpg";
 import sazonReservas from "@/public/proyectos/sazon-de-casa/celular-reservas.jpg";
@@ -119,6 +123,70 @@ export const proyectos: Proyecto[] = [
       descripcion:
         "50 segundos grabados en la demo publicada, sin sonido: una reserva desde el celular en 12 segundos, el correo de confirmación, dos personas pidiendo la misma hora a la vez (entra una sola) y el panel con el resumen y la agenda del día.",
     },
+  },
+  {
+    slug: "cafe-altura",
+    titulo: "Café Altura",
+    tipo: "Tienda en línea",
+    resumen:
+      "Tienda de café peruano con carrito, compra sin crear cuenta y un panel donde el negocio maneja pedidos, productos y stock.",
+    problema:
+      "Muchos negocios pequeños venden por mensajes: mandan fotos y precios uno por uno, confirman cada pago a mano y llevan el stock en una hoja aparte. Así se pierden ventas fuera del horario de atención y a veces se vende algo que ya se agotó.",
+    solucion:
+      "Una tienda abierta a toda hora, donde el cliente elige su café, ve cuánto queda y compra desde el celular, y un panel donde cada pedido pagado aparece listo para preparar. El backend pone siempre los precios y descuenta el stock una sola vez, aunque la confirmación del pago llegue repetida.",
+    funcionalidades: [
+      "Catálogo con categorías y búsqueda que ignora tildes: «chocolate», «Cusco», «espresso»",
+      "Variantes por peso y molido, cada una con su precio y su stock",
+      "Carrito que se guarda en el navegador y avisa cuánto falta para el envío gratis",
+      "Compra sin crear cuenta, con página de confirmación y correo con el resumen",
+      "Integración con Stripe lista para activarse; la demo usa un pago simulado que no pide tarjeta",
+      "Pedidos que avanzan de pagado a en preparación, enviado y entregado",
+      "Productos, variantes, stock y fotos desde el panel, con los cambios a la vista al momento",
+      "Resumen con ventas del mes, ventas por día y productos con poco stock",
+    ],
+    resultados: [
+      { valor: "100", etiqueta: "en rendimiento en celular" },
+      { valor: "100", etiqueta: "en accesibilidad y SEO" },
+      { valor: "81", etiqueta: "tests automáticos" },
+    ],
+    notaResultados:
+      "Puntajes de PageSpeed Insights en modo celular sobre la demo publicada, en la portada, el catálogo y una página de producto. Los tests cubren precios, stock, pagos repetidos y la API contra una base de datos real; el pago con Stripe se prueba con Stripe simulado.",
+    tecnologias: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "Stripe",
+      "Vitest",
+      "Docker",
+    ],
+    imagenes: {
+      portada: {
+        src: cafeEscritorio,
+        alt: "Catálogo de Café Altura en escritorio, con filtros por categoría, búsqueda y cafés con foto y precio",
+      },
+      celular: [
+        {
+          src: cafeInicio,
+          alt: "Portada en celular con los botones para comprar café y ver accesorios",
+        },
+        {
+          src: cafeProducto,
+          alt: "Página de un café en celular, con el precio y las opciones de peso y molido",
+        },
+        {
+          src: cafePanel,
+          alt: "Resumen del panel en celular con las ventas del mes, los pedidos por preparar y el stock bajo",
+        },
+      ],
+    },
+    demoUrl: "https://cafe-altura-tienda.vercel.app",
+    repoUrl: "https://github.com/NatalyPorras/cafe-altura-tienda",
+    aviso:
+      "Proyecto de demostración: la marca y sus pedidos son inventados y no se cobra dinero. Para ver el panel, entra en /panel con admin@cafealtura.pe y la contraseña altura-demo-2026.",
   },
   {
     slug: "sazon-de-casa",
