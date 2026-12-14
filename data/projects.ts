@@ -9,6 +9,7 @@ import cafeInicio from "@/public/proyectos/cafe-altura/celular-inicio.jpg";
 import cafePanel from "@/public/proyectos/cafe-altura/celular-panel.jpg";
 import cafeProducto from "@/public/proyectos/cafe-altura/celular-producto.jpg";
 import cafeEscritorio from "@/public/proyectos/cafe-altura/escritorio.jpg";
+import cafeVideoPortada from "@/public/proyectos/cafe-altura/video-portada.jpg";
 import sazonCarta from "@/public/proyectos/sazon-de-casa/celular-carta.jpg";
 import sazonInicio from "@/public/proyectos/sazon-de-casa/celular-inicio.jpg";
 import sazonReservas from "@/public/proyectos/sazon-de-casa/celular-reservas.jpg";
@@ -187,6 +188,12 @@ export const proyectos: Proyecto[] = [
     repoUrl: "https://github.com/NatalyPorras/cafe-altura-tienda",
     aviso:
       "Proyecto de demostración: la marca y sus pedidos son inventados y no se cobra dinero. Para ver el panel, entra en /panel con admin@cafealtura.pe y la contraseña altura-demo-2026.",
+    video: {
+      src: "/proyectos/cafe-altura/demo.mp4",
+      portada: cafeVideoPortada,
+      descripcion:
+        "52 segundos, sin sonido, grabados en una copia local con los datos de ejemplo: una compra desde el celular (búsqueda, peso y molido, carrito, datos y pago simulado), el pedido que llega al panel ya pagado, su paso a preparación y el stock que baja de 5 a 4.",
+    },
   },
   {
     slug: "sazon-de-casa",
