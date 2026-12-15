@@ -93,7 +93,7 @@ test("el mensaje incluye nombre, negocio, lo que necesita y el texto", () => {
   const contacto = esquemaContacto.parse(valido);
   assert.equal(
     mensajeContacto(contacto, textos),
-    "Hola, Nataly. Soy Rosa Huamán, de Panadería La Espiga.\n" +
+    "Hola, Mijhali. Soy Rosa Huamán, de Panadería La Espiga.\n" +
       "Necesito: Una web para mi negocio.\n\n" +
       "Quiero una web con mi catálogo\n\ny pedidos por WhatsApp.",
   );
@@ -107,7 +107,7 @@ test("sin negocio, el saludo solo lleva el nombre", () => {
   });
   assert.match(
     mensajeContacto(contacto, textos),
-    /^Hola, Nataly\. Soy Rosa Huamán\.\nNecesito: Un sistema a medida\./,
+    /^Hola, Mijhali\. Soy Rosa Huamán\.\nNecesito: Un sistema a medida\./,
   );
 });
 

@@ -1,6 +1,6 @@
 {
   "Metadatos": {
-    "titulo": "Nataly Porras | Webs y sistemas a medida con Next.js y NestJS",
+    "titulo": "Mijhali | Webs y sistemas a medida con Next.js y NestJS",
     "descripcion": "Desarrollo webs y sistemas a medida para negocios con Next.js y NestJS: páginas que venden, reservas, inventarios y pagos en línea. Desde Lima, Perú."
   },
   "Navegacion": {
@@ -124,7 +124,7 @@
     "llamada": "¿Necesitas algo parecido para tu negocio?",
     "llamadaBajada": "Cuéntame qué quieres resolver y te respondo con una propuesta y un precio cerrado.",
     "escribeme": "Escríbeme por WhatsApp",
-    "mensaje": "Hola, Nataly. Vi el proyecto {titulo} en tu página y quiero algo parecido para mi negocio.",
+    "mensaje": "Hola, Mijhali. Vi el proyecto {titulo} en tu página y quiero algo parecido para mi negocio.",
     "tituloPagina": "{titulo}: {tipo}"
   },
   "NoEncontrada": {
@@ -172,15 +172,15 @@
       "mensajeLargo": "Usa 1000 caracteres o menos."
     },
     "mensajeWhatsApp": {
-      "saludo": "Hola, Nataly. Soy {nombre}.",
-      "saludoNegocio": "Hola, Nataly. Soy {nombre}, de {negocio}.",
+      "saludo": "Hola, Mijhali. Soy {nombre}.",
+      "saludoNegocio": "Hola, Mijhali. Soy {nombre}, de {negocio}.",
       "necesito": "Necesito: {tipo}."
     },
-    "mensajeInicial": "Hola, Nataly. Vi tu página y quiero conversar sobre un proyecto."
+    "mensajeInicial": "Hola, Mijhali. Vi tu página y quiero conversar sobre un proyecto."
   },
   "Compartir": {
     "titulo": "Desarrollo webs y sistemas a medida para negocios",
     "detalle": "Next.js · NestJS · TypeScript",
-    "alt": "Nataly Porras, dev full stack: desarrollo webs y sistemas a medida para negocios con Next.js y NestJS"
+    "alt": "Mijhali, dev full stack: desarrollo webs y sistemas a medida para negocios con Next.js y NestJS"
   }
 }

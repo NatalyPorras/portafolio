@@ -3,8 +3,8 @@
  * cámbialos aquí y se actualizan en toda la página.
  */
 export const perfil = {
-  nombre: "Nataly Porras",
-  iniciales: "NP",
+  nombre: "Mijhali",
+  iniciales: "M",
   rol: "Dev full stack",
   ciudad: "Lima, Perú",
   /** Número con código de país, sin + ni espacios. */

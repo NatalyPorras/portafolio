@@ -1,4 +1,4 @@
-# Nataly Porras · Portafolio
+# Mijhali · Portafolio
 
 Mi página personal como dev full stack: qué hago, los proyectos que he construido, cómo trabajo y una forma directa de escribirme por WhatsApp.
 
