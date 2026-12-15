@@ -115,7 +115,7 @@ export const proyectos: Proyecto[] = [
       ],
     },
     demoUrl: "https://barberia-filo-lima.vercel.app",
-    repoUrl: "https://github.com/NatalyPorras/barberia-reservas",
+    repoUrl: "https://github.com/mijhali/barberia-reservas",
     aviso:
       "Proyecto de demostración: la barbería, su equipo y sus clientes son inventados. Para ver el panel, entra con admin@barberiafilo.pe y la contraseña filo-demo-2026.",
     video: {
@@ -185,7 +185,7 @@ export const proyectos: Proyecto[] = [
       ],
     },
     demoUrl: "https://cafe-altura-tienda.vercel.app",
-    repoUrl: "https://github.com/NatalyPorras/cafe-altura-tienda",
+    repoUrl: "https://github.com/mijhali/cafe-altura-tienda",
     aviso:
       "Proyecto de demostración: la marca y sus pedidos son inventados y no se cobra dinero. Para ver el panel, entra en /panel con admin@cafealtura.pe y la contraseña altura-demo-2026.",
     video: {
@@ -249,7 +249,7 @@ export const proyectos: Proyecto[] = [
       ],
     },
     demoUrl: "https://sazon-de-casa-psi.vercel.app",
-    repoUrl: "https://github.com/NatalyPorras/sazon-de-casa",
+    repoUrl: "https://github.com/mijhali/sazon-de-casa",
     aviso:
       "Proyecto de demostración: el restaurante, su dirección y sus reseñas son inventados.",
   },

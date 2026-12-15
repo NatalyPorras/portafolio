@@ -10,7 +10,7 @@ export const perfil = {
   /** Número con código de país, sin + ni espacios. */
   whatsapp: "51953263944",
   correo: "natalypc27@gmail.com",
-  github: "https://github.com/NatalyPorras",
+  github: "https://github.com/mijhali",
   /** MARCADOR: tu enlace de LinkedIn, por ejemplo https://www.linkedin.com/in/tu-usuario */
   linkedin: "",
   /** MARCADOR: ruta de tu foto dentro de public/, por ejemplo "/foto.jpg". */
